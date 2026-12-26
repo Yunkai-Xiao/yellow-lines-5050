@@ -9,6 +9,7 @@ import block_shapes as G, design, shots, actors
 def main():
     args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
     path=(Path(args[0]) if args else src.parent/'YellowLines.blend').resolve()
+    path.parent.mkdir(parents=True,exist_ok=True)
     if path.exists() and '--replace' not in args:
         raise FileExistsError('Only overwrite a disposable build. Choose another filename.')
     sc=G.scene(1280,720)
