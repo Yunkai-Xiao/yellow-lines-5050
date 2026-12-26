@@ -1,0 +1,97 @@
+{
+  "frames": 432,
+  "fps": 24,
+  "duration": 18,
+  "armatures": 3,
+  "bones": 75,
+  "meshes": 1495,
+  "cycles_samples": 24,
+  "external_dependencies": 0,
+  "markers": [
+    [
+      1,
+      "S01"
+    ],
+    [
+      85,
+      "S02"
+    ],
+    [
+      192,
+      "S03"
+    ],
+    [
+      320,
+      "S04"
+    ]
+  ],
+  "counts": {
+    "S01": 84,
+    "S02": 107,
+    "lapel": 276,
+    "sleeve": 276,
+    "S03": 128,
+    "stop": 110,
+    "S04": 113
+  },
+  "peak_value_and_frame": {
+    "body_error_m": [
+      1.2e-07,
+      319
+    ],
+    "palm_error_m": [
+      1.22e-06,
+      194
+    ],
+    "control_error_m": [
+      0.0,
+      1
+    ],
+    "arm_end_error_m": [
+      7.3e-07,
+      183
+    ],
+    "elbow_error_m": [
+      1.29e-06,
+      299
+    ],
+    "shoe_error_m": [
+      9e-07,
+      201
+    ],
+    "weight_error": [
+      3e-08,
+      102
+    ],
+    "ground_error_m": [
+      5.2e-07,
+      321
+    ],
+    "foot_slide_m": [
+      7.7e-07,
+      190
+    ],
+    "cart_travel_error_m": [
+      6e-08,
+      152
+    ],
+    "axle_roll_error_m": [
+      2e-08,
+      152
+    ],
+    "contact_error_m": [
+      9.9e-07,
+      286
+    ],
+    "largest_reverse_step_m": [
+      0.0,
+      250
+    ]
+  },
+  "hands": 2592,
+  "contact_samples": 662,
+  "intervention_rays": 250,
+  "rays": 250,
+  "cart_travel_m": 0.531,
+  "check_alerts": 0
+}

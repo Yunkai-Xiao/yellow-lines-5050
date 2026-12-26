@@ -1,0 +1,21 @@
+{
+  "master_sha256": "1e5d69bdf006b2701d6e00231c8d0e5f26f286078543e3ab000ae74974307072",
+  "Blender": "4.5.18 LTS",
+  "frame": 246,
+  "edited_control": "Touch_Kit.L",
+  "skinned_surface": "Kit | Palm.L",
+  "hand_moved_mm": 22.44972,
+  "target_residual_mm": 0.00068,
+  "restored_delta_mm": 0.0,
+  "lens_edit_mm": 8,
+  "color_edit_restored": true,
+  "parcel_followed_mm": 110.00001,
+  "orphans": {
+    "meshes": [],
+    "actions": [],
+    "materials": [],
+    "cameras": [],
+    "armatures": []
+  },
+  "source_unchanged": true
+}

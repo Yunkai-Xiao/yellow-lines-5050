@@ -1,0 +1,13 @@
+{
+  "frames": 432,
+  "overlapping_mesh_pairs": 62,
+  "pair_frame_samples": 3981,
+  "off_grip_samples": 0,
+  "first_off_grip": [],
+  "bumper_near_frames": [
+    122,
+    123,
+    124,
+    125
+  ]
+}
