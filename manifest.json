@@ -1,0 +1,181 @@
+{
+  "title": "黄线两侧 / Yellow Lines",
+  "description": "物流仓库内两人扭打，第三人上前分开",
+  "project": {
+    "path": "01_project/YellowLines.blend",
+    "sha256": "1e5d69bdf006b2701d6e00231c8d0e5f26f286078543e3ab000ae74974307072",
+    "software": "Blender 4.5.18 LTS",
+    "build": "4b433dc91dcc",
+    "scene": "Yellow Lines | Bay 06",
+    "units": "METRIC",
+    "scale": 1.0,
+    "rigs": 3,
+    "bones": 75,
+    "arm_ik": 6
+  },
+  "timeline": {
+    "first": 1,
+    "last": 432,
+    "fps": 24,
+    "seconds": 18,
+    "shotlist": "shotlist.csv",
+    "shots": [
+      {
+        "id": "S01",
+        "marker_and_camera": "S01 | Inbound",
+        "start": 1,
+        "end": 84,
+        "frame_count": 84,
+        "folder": "04_render/S01",
+        "preview": "08_preview/previews/S01.mp4",
+        "contact_sheet": "08_preview/contacts/S01.png",
+        "contact_frames": [
+          1,
+          42,
+          84
+        ],
+        "proof": "08_preview/proof/S01.csv",
+        "comparison_frames": [
+          1,
+          42,
+          84
+        ]
+      },
+      {
+        "id": "S02",
+        "marker_and_camera": "S02 | Friction",
+        "start": 85,
+        "end": 191,
+        "frame_count": 107,
+        "folder": "04_render/S02",
+        "preview": "08_preview/previews/S02.mp4",
+        "contact_sheet": "08_preview/contacts/S02.png",
+        "contact_frames": [
+          85,
+          138,
+          191
+        ],
+        "proof": "08_preview/proof/S02.csv",
+        "comparison_frames": [
+          85,
+          122,
+          138,
+          191
+        ]
+      },
+      {
+        "id": "S03",
+        "marker_and_camera": "S03 | Intervention",
+        "start": 192,
+        "end": 319,
+        "frame_count": 128,
+        "folder": "04_render/S03",
+        "preview": "08_preview/previews/S03.mp4",
+        "contact_sheet": "08_preview/contacts/S03.png",
+        "contact_frames": [
+          192,
+          255,
+          319
+        ],
+        "proof": "08_preview/proof/S03.csv",
+        "comparison_frames": [
+          192,
+          246,
+          255,
+          319
+        ]
+      },
+      {
+        "id": "S04",
+        "marker_and_camera": "S04 | Clear aisle",
+        "start": 320,
+        "end": 432,
+        "frame_count": 113,
+        "folder": "04_render/S04",
+        "preview": "08_preview/previews/S04.mp4",
+        "contact_sheet": "08_preview/contacts/S04.png",
+        "contact_frames": [
+          320,
+          376,
+          432
+        ],
+        "proof": "08_preview/proof/S04.csv",
+        "comparison_frames": [
+          320,
+          368,
+          376,
+          432
+        ]
+      }
+    ]
+  },
+  "render": {
+    "size": [
+      1280,
+      720
+    ],
+    "format": "PNG RGB 16-bit per channel",
+    "engine": "Cycles CPU",
+    "samples": 24,
+    "denoise": true,
+    "view": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.44,
+    "review_output": "//../04_render/Review/PL_",
+    "sequence": "04_render/Sxx/YL_NNNN.png"
+  },
+  "resources": {
+    "external_assets": [],
+    "linked_libraries": [],
+    "simulation_caches": [],
+    "required_addons": [],
+    "notes": [
+      "02_assets/README.md",
+      "03_cache/README.md"
+    ]
+  },
+  "edit": {
+    "entry": "05_edit/assemble.py",
+    "software": [
+      "CPython 3.12.10",
+      "PyAV 18.0.0",
+      "Pillow 10.4.0",
+      "FFmpeg libx264"
+    ],
+    "audio": [],
+    "method": "cuts only"
+  },
+  "movie": {
+    "path": "07_output/YellowLines.mp4",
+    "sha256": "117abbba164e8909dcdfb9ea415b9eadf6f9ae52e7653032270481ef847d32ab",
+    "format": "H.264 BT.709 yuv420p"
+  },
+  "validation": {
+    "reports": "08_preview/reports",
+    "motion": "08_preview/paths.svg",
+    "alternate_angles": "08_preview/stills",
+    "proof": "08_preview/proof/summary.json",
+    "cuts": "08_preview/cuts.png",
+    "cut_table": "08_preview/reports/cuts.csv",
+    "hand_geometry": "08_preview/reports/arms.csv"
+  },
+  "rights": {
+    "original_ai_assisted": true,
+    "third_party_creative_assets": [],
+    "grant": "rights/ORIGIN.md",
+    "tools": "rights/BOM.md",
+    "attachment": "rights/ATTACHMENT.md",
+    "signed": false,
+    "scope": "委托方和指定客户依约检查、修改、渲染、训练、评测及改编，具体以授权说明为准"
+  },
+  "inventory": {
+    "path": "rights/files.csv",
+    "sha256": "575b97cc0ca2856ce4d2b68422297c60a991099e013ca8e78eec3d80ad1d30e2",
+    "files": 504,
+    "bytes": 1908180594,
+    "excludes": [
+      "manifest.json",
+      "rights/files.csv"
+    ]
+  }
+}

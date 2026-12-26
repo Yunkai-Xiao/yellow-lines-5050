@@ -17,8 +17,8 @@
 | 工具 | 使用点 | 许可与查证位置 |
 |---|---|---|
 | Blender 4.5.18 LTS，构建 4b433dc91dcc | 几何、动作、相机、Cycles 与复核 | Blender Foundation。该构建安装根目录 `copyright.txt` 声明 GNU GPL v2 或更新版本。原文件 SHA-256 为 `d9af8751bc266097a9cc3100adbafca8870d95bf8efb91ab510f916a659bb71b`。[版本存档](https://download.blender.org/release/Blender4.5/) |
-| CPython 3.12.10 | 影片编码、目录和摘要复核 | [Python 授权说明](https://docs.python.org/3/license.html) |
-| PyAV 18.0.0 | 调用 FFmpeg 解码 PNG 和写入无声 H.264 | 本地包标识 BSD-3-Clause。[许可](https://github.com/PyAV-Org/PyAV/blob/master/LICENSE.txt) |
+| CPython 3.12.10 | 影片编码、目录和摘要复核 | [Python 3.12 授权说明](https://docs.python.org/3.12/license.html) |
+| PyAV 18.0.0 | 调用 FFmpeg 解码 PNG 和写入无声 H.264 | 本地包标识 BSD-3-Clause。[18.0.0 许可](https://github.com/PyAV-Org/PyAV/blob/v18.0.0/LICENSE.txt) |
 | FFmpeg，libavcodec 62.28.102 与 libx264 | 本机编码工具链 | [FFmpeg 组件许可](https://ffmpeg.org/legal.html)。所用编解码器为 libx264，未附带库或分发编解码器 |
 | Pillow 10.4.0 | 检查预览、排联系表和图形 | [Pillow 10.4.0 的许可文件](https://github.com/python-pillow/Pillow/blob/10.4.0/LICENSE) |
 

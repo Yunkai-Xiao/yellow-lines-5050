@@ -1,0 +1,30 @@
+{
+  "file": "YellowLines.mp4",
+  "frames": 432,
+  "fps": 24,
+  "seconds": 18.0,
+  "h264": "yuv420p",
+  "dimensions": [
+    1280,
+    720
+  ],
+  "audio_streams": 0,
+  "continuous_pts": true,
+  "bits_per_second": 6141716,
+  "first_keyframes": [
+    1,
+    49,
+    85,
+    133,
+    181,
+    192,
+    240,
+    288,
+    320,
+    368,
+    416
+  ],
+  "thumb_mae_avg": 0.88023,
+  "thumb_mae_peak": 0.98509,
+  "thumb_peak_frame": "YL_0319"
+}
