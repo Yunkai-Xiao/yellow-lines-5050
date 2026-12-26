@@ -1,0 +1,22 @@
+{
+  "file": "S04.mp4",
+  "frames": 113,
+  "fps": 24,
+  "seconds": 4.708333,
+  "h264": "yuv420p",
+  "dimensions": [
+    640,
+    360
+  ],
+  "audio_streams": 0,
+  "continuous_pts": true,
+  "bits_per_second": 659350,
+  "first_keyframes": [
+    1,
+    49,
+    97
+  ],
+  "thumb_mae_avg": 2.48019,
+  "thumb_mae_peak": 2.83144,
+  "thumb_peak_frame": "YL_0415"
+}
