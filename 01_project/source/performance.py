@@ -28,7 +28,11 @@ def contact_weight(f,s):
 def pose(f,s):
     fight=strain(f)
     approach=ramp(f,29,93)
+    drive=pulse((f-113)/34)
+    counter=pulse((f-144)/28)
+    check=pulse((f-172)/35)
     shift=fight*(.085*sin((f-118)*.11)+.026*sin(.16*f))
+    shift+=.074*drive-.115*counter+.067*check
     push=fight*sin((f-115)*.075)
     split=ramp(f,249,335)
     if s==0:
@@ -44,14 +48,15 @@ def pose(f,s):
         pelvis=V((x,y+.094*crouch,.946-.052*crouch+run))
         return point,pelvis,-Y,X
     compressed=(ramp(f,70,99)-ramp(f,257,326))
-    reach=.94-.614*approach+.908*split
-    y=s*(.055*(1-approach)+.028*push-.07*split)
-    duck=.063*compressed+.032*s*push+.013*abs(push)
+    reach=.94-.614*approach+.908*split+.031*drive-.021*counter+.024*check
+    y=s*(.055*(1-approach)+.028*push-.07*split+.027*drive-.028*counter)
+    yield_to_load=(drive if s==1 else counter)
+    duck=.063*compressed+.032*s*push+.013*abs(push)+.091*yield_to_load+.039*check
     protest=(ramp(f,8,19)-ramp(f,70,93))*sin(.146*f+s)
     breathe=.009*sin(.101*f+.96*s)+.013*protest
     recover=pulse((f-343-6*s)/41)
     center=V((s*reach+shift-.032*protest,y,1.465-.018*s-duck+breathe-.04*recover))
-    pelvis=V((s*(reach+.048+.105*compressed)+.45*shift,y,.93-.068*compressed-.02*s*push-.012*recover))
+    pelvis=V((s*(reach+.048+.105*compressed)+.45*shift,y,.93-.068*compressed-.02*s*push-.012*recover-.078*yield_to_load-.022*check))
     forward=-s*X
     return center,pelvis,forward,Y
 
@@ -124,6 +129,11 @@ def action(f):
         loose=start+V((-s*(.166+.12*pulse0),h*.047,-.528+.325*pulse0+.065*pulse0*sin(f*.27)))
         anchor=bs[-s]['chest']+V((s*.165,h*.092,-.055+.018*sin(.124*f)))
         stop=b['chest']+V((-s*.188,.18,-.147))
+        # One worker smooths the front of the jacket as the other backs down.
+        if s==-1:
+            reset=ramp(f,347,365)-ramp(f,384,408)
+            own=b['chest']+V((.175,-.098,-.056-.116*ramp(f,362,386)))
+            loose=loose.lerp(own,reset)
         hand=loose.lerp(anchor,grip)
         if h==1:hand=hand.lerp(stop,brake)
         fit_arm(b,h,hand,V((.1*s,.88*h,-1.0)),'lapel' if check else 'free',anchor if check else None)
@@ -134,6 +144,9 @@ def action(f):
         loose=start+V((-s*(.17+.12*gesture),h*.067,-.525+.378*gesture+.042*gesture*cos(f*.27)))
         opponent=bs[-s]['limbs'][h]
         anchor=contact(opponent['hand'],opponent['elbow'],.42,V((0,h*.52,-1.0)),.103)
+        if s==1:
+            concede=ramp(f,327,348)-ramp(f,365,394)
+            loose=loose.lerp(start+V((-.319,-.139,-.158)),concede)
         hand=loose.lerp(anchor,grip)
         stop=b['chest']+V((-s*.188,.18,-.147))
         if h==1:hand=hand.lerp(stop,brake)

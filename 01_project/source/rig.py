@@ -88,6 +88,10 @@ def looking(s,f,d):
         yaw=.48*(ramp(f,225,260)-ramp(f,344+8*s,382+8*s))-.084*(1-strain(f))+.043*sin(f*.091+s)
         pitch=.046*s-.15*strain(f)+.08*sin(f*.24+s)*(1-ramp(f,70,105))-.21*pulse((f-337-13*s)/71)
         pitch+=.037*sin((f-135)*.15+s)*strain(f)
+        pitch-=.135*pulse((f-(141 if s==-1 else 113))/33)
+        if s==-1:
+            pitch-=.134*pulse((f-344)/51)
+            yaw-=.155*pulse((f-344)/52)
     horizontal=(front*cos(yaw)+across*sin(yaw)).normalized()
     gaze=horizontal*cos(pitch)+Z*sin(pitch)
     up=Z*cos(pitch)-horizontal*sin(pitch)
@@ -98,6 +102,7 @@ def finger_layout(s,h,d,f):
     palm=limb['hand'];forward=d['front']
     lateral=d['side']*h
     guard=ramp(f,299,323)-ramp(f,371,415) if s==0 else 0.
+    if s==1 and h==-1:guard=ramp(f,332,352)-ramp(f,366,391)
     grip=contact_weight(f,s)
     loose=.25+.17*sin(.082*f+s+h)
     flex=.73*grip+.25+loose*(1-grip)
