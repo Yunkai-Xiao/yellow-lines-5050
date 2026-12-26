@@ -1,0 +1,22 @@
+{
+  "file": "S03.mp4",
+  "frames": 128,
+  "fps": 24,
+  "seconds": 5.333333,
+  "h264": "yuv420p",
+  "dimensions": [
+    640,
+    360
+  ],
+  "audio_streams": 0,
+  "continuous_pts": true,
+  "bits_per_second": 665742,
+  "first_keyframes": [
+    1,
+    49,
+    97
+  ],
+  "thumb_mae_avg": 2.58369,
+  "thumb_mae_peak": 3.69361,
+  "thumb_peak_frame": "YL_0319"
+}
