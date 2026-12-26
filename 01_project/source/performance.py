@@ -49,8 +49,8 @@ def pose(f,s):
     duck=.063*compressed+.032*s*push+.013*abs(push)
     protest=(ramp(f,8,19)-ramp(f,70,93))*sin(.146*f+s)
     breathe=.009*sin(.101*f+.96*s)+.013*protest
-    recover=pulse((f-330-6*s)/41)
-    center=V((s*reach+shift-.032*protest-s*.047*recover,y,1.465-.018*s-duck+breathe-.035*recover))
+    recover=pulse((f-343-6*s)/41)
+    center=V((s*reach+shift-.032*protest,y,1.465-.018*s-duck+breathe-.04*recover))
     pelvis=V((s*(reach+.048+.105*compressed)+.45*shift,y,.93-.068*compressed-.02*s*push-.012*recover))
     forward=-s*X
     return center,pelvis,forward,Y
