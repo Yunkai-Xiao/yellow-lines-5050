@@ -12,10 +12,13 @@
 
 ## 还原和检查
 
+[前臂与手套坐标](../08_preview/reports/arms.csv) 直接从已保存场景读取，不调用动作生成器。以帧号、角色和左右手关联 [接触表](../08_preview/reports/contact.csv)。`elbow` 与 `wrist` 是前臂骨首尾，`palm_mesh` 是变形后手掌网格的顶点坐标均值，`hand_tip` 与 `digit_2_tip` 是掌骨与第二指骨末端。坐标为世界空间米数，末列是手掌网格中心到对应目标的距离，单位为毫米。关节定位精度和手套与衣服表面的贴合程度分开核对。每次重新运行手臂导出时请指定新目录。
+
 主工程已经包含资产、动作和相机。播放或修改不需要执行任何脚本。下列命令从项目根目录运行，假定同版本 Blender 可通过 `blender` 调用。Windows 也可替换成安装目录内的可执行程序。输出放入单独的 `test_output` 文件夹。
 
 ```sh
 blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 7 --python tools/review_scene.py -- 01_project/YellowLines.blend test_output/rig
+blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 7 --python tools/arms.py -- 01_project/YellowLines.blend test_output/hands
 blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 7 --python tools/pose_test.py -- 01_project/YellowLines.blend test_output/edit
 blender -b --factory-startup --disable-autoexec -t 4 --python-exit-code 7 --python tools/mesh_review.py -- 01_project/YellowLines.blend test_output/surfaces
 blender -b --factory-startup --disable-autoexec -t 8 --python-exit-code 7 --python tools/render.py -- 01_project/YellowLines.blend test_output/frames 122 246 368
